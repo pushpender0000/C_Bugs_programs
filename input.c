@@ -4,6 +4,8 @@
 
 #define MAX_NAME_LEN 100
 
+#Changes done
+
 
 typedef struct {
     char name[MAX_NAME_LEN];
