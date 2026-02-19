@@ -4,6 +4,7 @@
 
 #define MAX_NAME_LEN 100
 
+
 typedef struct {
     char name[MAX_NAME_LEN];
     int age;
